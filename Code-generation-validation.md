@@ -1,4 +1,3 @@
-# Code generation/validation
 Here we will look at how to generate an OTP on client side and validate it on server side
 
 ## Code generation
