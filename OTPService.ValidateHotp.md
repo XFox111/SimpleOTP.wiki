@@ -21,7 +21,7 @@ Counter span from which OTP codes remain valid.
 
 `resyncCounter` `Boolean`
 
-Defines whether method should resync <see `OTPConfiguration.Counter` of the `target` or not after successful validation.
+Defines whether method should resync `OTPConfiguration.Counter` of the `target` or not after successful validation.
 ### Returns
 `True` if code is valid, `False` if it isn't.
 
