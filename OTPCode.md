@@ -1,4 +1,4 @@
-Namespace: `SimpleOTP`
+Namespace: `SimpleOTP.Models`
 
 Assembly: `SimpleOTP.dll`
 
