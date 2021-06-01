@@ -6,7 +6,7 @@
   - [OTP overview (Wikipedia)](https://en.wikipedia.org/wiki/Time-based_One-Time_Password)
   - [Configuration](https://github.com/XFox111/SimpleOTP/wiki/Configuration)
   - [Code generation/validation](https://github.com/XFox111/SimpleOTP/wiki/Code-generation-or-validation)
-  - [OTPFactory](https://github.com/XFox111/SimpleOTP/wiki/OTPFactory-overview) (TBD)
+  - [OTPFactory](https://github.com/XFox111/SimpleOTP/wiki/OTPFactory-overview)
 - [API reference](https://github.com/XFox111/SimpleOTP/wiki/API-reference)
   - [OTPService](https://github.com/XFox111/SimpleOTP/wiki/OTPService)
     - [GenerateCode](https://github.com/XFox111/SimpleOTP/wiki/OTPService.GenerateCode)
