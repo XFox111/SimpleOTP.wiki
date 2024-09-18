@@ -31,5 +31,9 @@
 
 ## EugeneFox.SimpleOTP.DependencyInjection package
 
-> [!NOTE]
-This section is still in development.
+- **SimpleOTP.DependencyInjection**
+	- [IOtpService](./simpleotp.dependencyinjection.iotpservice)
+	- [OtpOptions](./simpleotp.dependencyinjection.otpoptions)
+	- [OtpServiceConfig](./simpleotp.dependencyinjection.otpserviceconfig)
+	- [OtpServiceExtensions](./simpleotp.dependencyinjection.otpserviceextensions)
+	- [ToleranceSpanConfig](./simpleotp.dependencyinjection.tolerancespanconfig)
