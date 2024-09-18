@@ -1,33 +1,33 @@
 ## EugeneFox.SimpleOTP package
 
 - **SimpleOTP**
-	- [HashAlgorithmProviders](./simpleotp.hashalgorithmproviders.md)
-	- [Hotp](./simpleotp.hotp.md)
-	- [Otp](./simpleotp.otp.md)
-	- [OtpAlgorithm](./simpleotp.otpalgorithm.md)
-	- [OtpCode](./simpleotp.otpcode.md)
-	- [OtpConfig](./simpleotp.otpconfig.md)
-	- [OtpSecret](./simpleotp.otpsecret.md)
-	- [OtpType](./simpleotp.otptype.md)
-	- [OtpUriFormat](./simpleotp.otpuriformat.md)
-	- [ToleranceSpan](./simpleotp.tolerancespan.md)
-	- [Totp](./simpleotp.totp.md)
+	- [HashAlgorithmProviders](./simpleotp.hashalgorithmproviders)
+	- [Hotp](./simpleotp.hotp)
+	- [Otp](./simpleotp.otp)
+	- [OtpAlgorithm](./simpleotp.otpalgorithm)
+	- [OtpCode](./simpleotp.otpcode)
+	- [OtpConfig](./simpleotp.otpconfig)
+	- [OtpSecret](./simpleotp.otpsecret)
+	- [OtpType](./simpleotp.otptype)
+	- [OtpUriFormat](./simpleotp.otpuriformat)
+	- [ToleranceSpan](./simpleotp.tolerancespan)
+	- [Totp](./simpleotp.totp)
 
 - **SimpleOTP.Converters**
-	- [OtpAlgorithmJsonConverter](./simpleotp.converters.otpalgorithmjsonconverter.md)
-	- [OtpCodeJsonConverter](./simpleotp.converters.otpcodejsonconverter.md)
-	- [OtpConfigJsonConverter](./simpleotp.converters.otpconfigjsonconverter.md)
-	- [OtpSecretJsonConverter](./simpleotp.converters.otpsecretjsonconverter.md)
+	- [OtpAlgorithmJsonConverter](./simpleotp.converters.otpalgorithmjsonconverter)
+	- [OtpCodeJsonConverter](./simpleotp.converters.otpcodejsonconverter)
+	- [OtpConfigJsonConverter](./simpleotp.converters.otpconfigjsonconverter)
+	- [OtpSecretJsonConverter](./simpleotp.converters.otpsecretjsonconverter)
 
 - **SimpleOTP.Encoding**
-	- [Base32Encoder](./simpleotp.encoding.base32encoder.md)
-	- [IEncoder](./simpleotp.encoding.iencoder.md)
+	- [Base32Encoder](./simpleotp.encoding.base32encoder)
+	- [IEncoder](./simpleotp.encoding.iencoder)
 
 - **SimpleOTP.Fluent**
-	- [OtpBuilder](./simpleotp.fluent.otpbuilder.md)
-	- [OtpConfigBuilder](./simpleotp.fluent.otpconfigbuilder.md)
-	- [OtpConfigFluentExtensions](./simpleotp.fluent.otpconfigfluentextensions.md)
-	- [OtpFluentExtensions](./simpleotp.fluent.otpfluentextensions.md)
+	- [OtpBuilder](./simpleotp.fluent.otpbuilder)
+	- [OtpConfigBuilder](./simpleotp.fluent.otpconfigbuilder)
+	- [OtpConfigFluentExtensions](./simpleotp.fluent.otpconfigfluentextensions)
+	- [OtpFluentExtensions](./simpleotp.fluent.otpfluentextensions)
 
 ## EugeneFox.SimpleOTP.DependencyInjection package
 
